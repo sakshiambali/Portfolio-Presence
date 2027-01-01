@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Sakshi Ambali — Full Stack Developer Intern and BCA student from Bengaluru, India. Skilled in Python, JavaScript, Node.js, FastAPI, MySQL, and MongoDB." />
+  <meta name="keywords" content="Sakshi Ambali, Full Stack Developer, Web Developer, Python, JavaScript, Node.js, BCA, Bengaluru, portfolio" />
+  <meta name="author" content="Sakshi Ambali" />
+  <meta property="og:title" content="Sakshi Ambali — Full Stack Developer" />
+  <meta property="og:description" content="Personal portfolio of Sakshi Ambali, Full Stack Developer Intern and BCA student." />
+  <meta property="og:type" content="website" />
+  <title>Sakshi Ambali — Full Stack Developer</title>
+
+  <!-- Google Fonts: Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Lucide Icons — loaded synchronously so icons are ready before DOMContentLoaded -->
+  <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js"></script>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════
+       NAVIGATION
+  ═══════════════════════════════════════════ -->
+  <header class="navbar" id="navbar">
+    <a href="#home" class="brand" aria-label="Sakshi Ambali — Home">SA</a>
+
+    <nav class="nav-links" id="nav-links" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#projects">Projects</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark/light mode">
+        <i data-lucide="sun" class="icon-sun"></i>
+        <i data-lucide="moon" class="icon-moon"></i>
+      </button>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle mobile menu" aria-expanded="false">
+        <i data-lucide="menu" class="icon-menu"></i>
+        <i data-lucide="x" class="icon-close"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ═══════════════════════════════════════════
+         HERO SECTION
+    ═══════════════════════════════════════════ -->
+    <section class="hero section-shell" id="home" aria-label="Introduction">
+      <div class="hero-content">
+        <p class="eyebrow">Full Stack Developer Intern · Open to Opportunities</p>
+
+        <h1 class="hero-name">
+          <span class="hero-name-first">Sakshi</span>
+          <span class="hero-name-last">Ambali</span>
+        </h1>
+
+        <p class="tagline">Building web applications from idea to deployment.</p>
+
+        <p class="hero-intro">
+          BCA student and Full Stack Developer Intern at Nighan2 Labs, working with Python, JavaScript, Node.js, REST APIs, MySQL and MongoDB. I enjoy turning real-world problems into clean, functional software.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#projects" class="button button-primary">
+            <i data-lucide="folder-open"></i>
+            View Projects
+          </a>
+          <a href="#contact" class="button button-secondary">
+            <i data-lucide="send"></i>
+            Let's Connect
+          </a>
+        </div>
+
+      
+<div class="social-row">
+
+  <!-- GitHub -->
+  <a href="https://github.com/sakshiambali"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="GitHub profile">
+
+    <svg viewBox="0 0 24 24" width="20" height="20"
+         fill="currentColor" aria-hidden="true">
+      <path d="M12 .297a12 12 0 0 0-3.79 23.39c.6.11.82-.26.82-.58v-2.05c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.74.08-.74 1.2.09 1.83 1.23 1.83 1.23 1.07 1.83 2.8 1.3 3.49.99.11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.95 0-1.31.47-2.38 1.23-3.22-.12-.3-.53-1.52.12-3.17 0 0 1-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.3-1.55 3.3-1.23 3.3-1.23.65 1.65.24 2.87.12 3.17.77.84 1.23 1.91 1.23 3.22 0 4.62-2.8 5.64-5.48 5.94.43.37.81 1.1.81 2.22v3.29c0 .32.22.69.82.57A12 12 0 0 0 12 .297Z"/>
+    </svg>
+
+    GitHub
+  </a>
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/sakshi-ambali/"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="LinkedIn profile">
+
+    <svg viewBox="0 0 24 24" width="20" height="20"
+         fill="currentColor" aria-hidden="true">
+      <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.35V9h3.414v1.561h.049c.476-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286ZM5.337 7.433a2.062 2.062 0 1 1 0-4.124 2.062 2.062 0 0 1 0 4.124ZM3.56 20.452h3.558V9H3.56v11.452ZM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003Z"/>
+    </svg>
+
+    LinkedIn
+  </a>
+
+</div>
+
+      </div>
+
+      <div class="portrait-wrap">
+        <div class="portrait-frame">
+          <img
+            src="assets/images/self.jpg"
+            alt="Sakshi Ambali — Full Stack Developer"
+            id="profile-img"
+            onerror="this.style.display='none'; document.getElementById('portrait-fallback').style.display='grid';"
+          />
+          <div class="portrait-placeholder" id="portrait-fallback" aria-hidden="true">SA</div>
+        </div>
+        <div class="portrait-badge">
+          <span class="badge-dot"></span>
+          Available for opportunities
+        </div>
+      </div>
+
+      <!-- Decorative background blobs -->
+      <div class="hero-blob hero-blob-1" aria-hidden="true"></div>
+      <div class="hero-blob hero-blob-2" aria-hidden="true"></div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         ABOUT ME
+    ═══════════════════════════════════════════ -->
+    <section class="about section-shell" id="about" aria-label="About me">
+      <div class="section-label-col">
+        <p class="section-kicker">About Me</p>
+        <h2 class="section-heading">Who I<br /><em>am.</em></h2>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="about-lead">
+        <b>  I'm <strong>Sakshi Ambali</strong>, a BCA student at KLE Society's SSMS BCA College, Athani, graduating in 2027. My interest in technology started with wanting to understand how websites and apps work — and grew into a genuine passion for building them.
+        </b>
+        </p>
+        <p>
+          I am currently interning as a Full Stack Developer at Nighan2 Labs Pvt. Ltd. in Bengaluru, where I work on real projects involving both frontend and backend development. My day-to-day includes writing Python and JavaScript code, building and testing REST APIs, working with MySQL and MongoDB databases, and using Git and GitHub for version control.
+        </p>
+        <p>
+          I have built projects that range from a full job recruitment portal to a Node.js CRUD application and an automated news scheduler — each one teaching me something new about how software is designed and maintained. I enjoy the full lifecycle of development: understanding the problem, planning the solution, writing clean code, testing it properly, and shipping something that works.
+        </p>
+        <p>
+          I am looking for an entry-level Software Developer, Web Developer, or Full Stack Developer role where I can keep learning, contribute meaningfully, and grow as a developer.
+        </p>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         TECHNICAL SKILLS
+    ═══════════════════════════════════════════ -->
+    <section class="skills-section section-shell" id="skills" aria-label="Technical skills">
+      <div class="section-heading-row reveal">
+        <div>
+          <p class="section-kicker">What I know</p>
+          <h2 class="section-heading">Technical<br /><em>Skills.</em></h2>
+        </div>
+        <p class="section-sub">Technologies and tools I work with regularly during development and learning.</p>
+      </div>
+
+      <div class="skill-list" role="list">
+
+        <div class="skill-group reveal" role="listitem">
+          <span class="skill-number">01</span>
+          <h3>Programming Languages</h3>
+          <ul aria-label="Programming languages">
+            <li>Python</li>
+            <li>JavaScript</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" role="listitem">
+          <span class="skill-number">02</span>
+          <h3>Frontend Development</h3>
+          <ul aria-label="Frontend skills">
+            <li>HTML5</li>
+            <li>CSS3</li>
+            <li>Bootstrap</li>
+            <li>Responsive Web Design</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" role="listitem">
+          <span class="skill-number">03</span>
+          <h3>Backend Development</h3>
+          <ul aria-label="Backend skills">
+            <li>Python</li>
+            <li>FastAPI</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" role="listitem">
+          <span class="skill-number">04</span>
+          <h3>Databases</h3>
+          <ul aria-label="Database skills">
+            <li>MySQL</li>
+            <li>MongoDB</li>
+            <li>SQL</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" role="listitem">
+          <span class="skill-number">05</span>
+          <h3>Tools &amp; Platforms</h3>
+          <ul aria-label="Tools and platforms">
+            <li>VS Code</li>
+            <li>Kiro</li>
+            <li>Git</li>
+            <li>GitHub</li>
+            <li>Postman</li>
+            <li>Figma</li>
+          </ul>
+        </div>
+
+        <div class="skill-group reveal" role="listitem">
+          <span class="skill-number">06</span>
+          <h3>Core Concepts</h3>
+          <ul aria-label="Core concepts">
+            <li>OOP</li>
+            <li>REST APIs</li>
+            <li>CRUD Operations</li>
+            <li>SDLC</li>
+            <li>Debugging</li>
+            <li>API Testing</li>
+            <li>UI/UX Design</li>
+          </ul>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         INTERNSHIP EXPERIENCE
+    ═══════════════════════════════════════════ -->
+    <section class="experience-section section-shell" id="experience" aria-label="Internship experience">
+      <div class="section-label-col reveal">
+        <p class="section-kicker">Work Experience</p>
+        <h2 class="section-heading">Intern&shy;ship<br /><em>Experience.</em></h2>
+      </div>
+
+      <div class="experience-card reveal" role="article">
+        <div class="exp-header">
+          <div class="exp-icon" aria-hidden="true">
+            <i data-lucide="building-2"></i>
+          </div>
+          <div class="exp-meta">
+            <p class="exp-role">Full Stack Developer Intern</p>
+            <p class="exp-company">Nighan2 Labs Pvt. Ltd.</p>
+            <p class="exp-duration">
+              <i data-lucide="calendar"></i>
+              August 2026 — Present · Bengaluru, India
+            </p>
+          </div>
+          <span class="exp-badge">Current</span>
+        </div>
+
+        <div class="exp-body">
+          <p class="exp-summary">
+            Working as part of the development team on real-world projects spanning both frontend and backend. Involved in the full development lifecycle — from writing and testing code to debugging, version control, and using developer tools in a professional environment.
+          </p>
+
+          <div class="exp-responsibilities">
+            <div class="exp-col">
+              <h4>What I work on</h4>
+              <ul>
+                <li>Building and maintaining frontend interfaces using HTML, CSS, and JavaScript</li>
+                <li>Developing backend logic and REST APIs using Python and JavaScript</li>
+                <li>Designing and querying relational databases with MySQL and document stores with MongoDB</li>
+                <li>Testing and documenting API endpoints using Postman</li>
+                <li>Using Chrome DevTools for debugging, performance inspection, and layout troubleshooting</li>
+                <li>Managing code and collaborating using Git and GitHub workflows</li>
+                <li>Working within the SDLC — understanding requirements, developing, testing, and iterating</li>
+              </ul>
+            </div>
+            <div class="exp-col">
+              <h4>What I have learned</h4>
+              <ul>
+                <li>How frontend and backend components connect through REST APIs</li>
+                <li>Real-world debugging and how to read error traces effectively</li>
+                <li>Database design decisions — when to use SQL vs NoSQL</li>
+                <li>How professional version control workflows (branching, commits) work in practice</li>
+                <li>How to write clean, readable code that other developers can maintain</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="exp-tags" aria-label="Technologies used">
+            <span>Python</span>
+            <span>JavaScript</span>
+            <span>Node.js</span>
+            <span>FastAPI</span>
+            <span>HTML/CSS</span>
+            <span>MySQL</span>
+            <span>MongoDB</span>
+            <span>Git</span>
+            <span>GitHub</span>
+            <span>Postman</span>
+            <span>Chrome DevTools</span>
+            <span>REST APIs</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         PROJECTS
+    ═══════════════════════════════════════════ -->
+    <section class="projects-section section-shell" id="projects" aria-label="Projects">
+      <div class="section-heading-row reveal">
+        <div>
+          <p class="section-kicker">What I've built</p>
+          <h2 class="section-heading">Featured<br /><em>Projects.</em></h2>
+        </div>
+        <p class="section-sub">Real projects I have designed, built, and pushed to GitHub.</p>
+      </div>
+
+      <div class="project-grid">
+
+        <!-- Project 1: HireHub -->
+        <article class="project-card accent-indigo reveal" aria-label="HireHub project">
+          <div class="project-top">
+            <span class="project-number">01</span>
+            <a href="https://github.com/sakshiambali/HireHub" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View HireHub on GitHub">
+              <i data-lucide="github"></i>
+            </a>
+          </div>
+          <h3 class="project-title">HireHub</h3>
+          <p class="project-type">Full Stack Web Application</p>
+          <p class="project-desc">
+            A full-featured job recruitment portal with three distinct user roles — Candidate, Recruiter, and Admin. Candidates can browse jobs, apply, track applications, and receive interview notifications. Recruiters can post jobs, manage applicants, and schedule interviews. Admins oversee the entire platform with analytics and audit logs.
+          </p>
+          <div class="project-detail">
+            <p><strong>Problem it solves:</strong> Centralises the entire recruitment workflow in one platform, replacing fragmented email-based hiring processes.</p>
+          </div>
+          <ul class="tech-list" aria-label="Technologies used">
+            <li>Python</li>
+            <li>Flask</li>
+            <li>MongoDB</li>
+            <li>Bootstrap 5</li>
+            <li>Chart.js</li>
+            <li>REST API</li>
+            <li>pytest</li>
+          </ul>
+        </article>
+
+        <!-- Project 2: CRUD Task Manager -->
+        <article class="project-card accent-violet reveal" aria-label="CRUD Task Manager project">
+          <div class="project-top">
+            <span class="project-number">02</span>
+            <a href="https://github.com/sakshiambali/CRUD-tasks-using-html-js-nodejs-mysql-without-ai" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View CRUD Task Manager on GitHub">
+              <i data-lucide="github"></i>
+            </a>
+          </div>
+          <h3 class="project-title">User Manager</h3>
+          <p class="project-type">Full Stack CRUD Application</p>
+          <p class="project-desc">
+            A beginner-friendly full-stack user management app built without any frontend framework. Supports Create, Retrieve, Update, and Delete operations from a single page. Passwords are stored as salted scrypt hashes — never in plain text. All interactions happen via a REST API with full client and server-side validation.
+          </p>
+          <div class="project-detail">
+            <p><strong>Problem it solves:</strong> Demonstrates clean full-stack fundamentals — Express REST API, MySQL persistence, and secure password handling — in the simplest possible structure.</p>
+          </div>
+          <ul class="tech-list" aria-label="Technologies used">
+            <li>HTML/CSS</li>
+            <li>JavaScript</li>
+            <li>Node.js</li>
+            <li>Express.js</li>
+            <li>MySQL</li>
+            <li>REST API</li>
+          </ul>
+        </article>
+
+        <!-- Project 3: Daily Tech News Scheduler -->
+        <article class="project-card accent-coral reveal" aria-label="Daily Tech News Scheduler project">
+          <div class="project-top">
+            <span class="project-number">03</span>
+            <a href="https://github.com/sakshiambali/Smart-Automation-Scheduler-Python-MongoDB-" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Daily Tech News Scheduler on GitHub">
+              <i data-lucide="github"></i>
+            </a>
+          </div>
+          <h3 class="project-title">Daily Tech News Scheduler</h3>
+          <p class="project-type">Automation + Backend Application</p>
+          <p class="project-desc">
+            A Python and MongoDB application that automatically collects, categorises, and delivers a daily technology news briefing. APScheduler fires at 6 AM to fetch articles from NewsData.io, score them, and store the top picks per category in MongoDB. A Flask REST API serves the news to a live browser dashboard that auto-refreshes every 15 seconds.
+          </p>
+          <div class="project-detail">
+            <p><strong>Problem it solves:</strong> Automates daily information gathering so readers receive a curated tech digest without manual effort.</p>
+          </div>
+          <ul class="tech-list" aria-label="Technologies used">
+            <li>Python</li>
+            <li>Flask</li>
+            <li>MongoDB</li>
+            <li>APScheduler</li>
+            <li>REST API</li>
+            <li>NewsData.io</li>
+          </ul>
+        </article>
+
+        <!-- Project 4: Machine Learning Projects -->
+        <article class="project-card accent-green reveal" aria-label="Machine Learning Projects">
+          <div class="project-top">
+            <span class="project-number">04</span>
+            <a href="https://github.com/sakshiambali/Machine-Learning-Projects" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Machine Learning Projects on GitHub">
+              <i data-lucide="github"></i>
+            </a>
+          </div>
+          <h3 class="project-title">Machine Learning Projects</h3>
+          <p class="project-type">Data Science · Python</p>
+          <p class="project-desc">
+            A beginner machine learning repository covering three core ML techniques: Classification, Regression, and Clustering. Each project is implemented in Python using scikit-learn, demonstrating how different algorithms solve different types of data problems.
+          </p>
+          <div class="project-detail">
+            <p><strong>Problem it solves:</strong> Explores how machines can learn patterns from data — classifying categories, predicting values, and grouping similar items.</p>
+          </div>
+          <ul class="tech-list" aria-label="Technologies used">
+            <li>Python</li>
+            <li>scikit-learn</li>
+            <li>Classification</li>
+            <li>Regression</li>
+            <li>Clustering</li>
+          </ul>
+        </article>
+
+        <!-- Project 5: Smart Electricity Bill Calculator -->
+        <article class="project-card accent-amber project-card-wide reveal" aria-label="Smart Electricity Bill Calculator project">
+          <div class="project-top">
+            <span class="project-number">05</span>
+            <a href="https://github.com/sakshiambali/Smart-electricity-bill-calculator-using--python" target="_blank" rel="noopener noreferrer" class="project-link" aria-label="View Smart Electricity Bill Calculator on GitHub">
+              <i data-lucide="github"></i>
+            </a>
+          </div>
+          <h3 class="project-title">Smart Electricity Bill Calculator</h3>
+          <p class="project-type">Python · Console Application</p>
+          <p class="project-desc">
+            A clean Python console program that calculates a customer's electricity bill using progressive pricing slabs. Collects customer details, validates input (rejects negatives and invalid values), applies tiered unit pricing, adds a fixed service charge, and prints a formatted bill. Written to demonstrate core Python fundamentals: functions, parameters, type conversion, conditional logic, and formatted output.
+          </p>
+          <div class="project-detail">
+            <p><strong>Problem it solves:</strong> Automates bill calculation by applying the correct pricing tier for each unit consumed, eliminating manual lookup errors.</p>
+          </div>
+          <ul class="tech-list" aria-label="Technologies used">
+            <li>Python</li>
+            <li>Functions</li>
+            <li>Input Validation</li>
+            <li>Conditional Logic</li>
+          </ul>
+        </article>
+
+      </div>
+
+      <div class="projects-footer reveal">
+        <a href="https://github.com/sakshiambali" target="_blank" rel="noopener noreferrer" class="button button-secondary">
+          <i data-lucide="github"></i>
+          View All Repositories
+        </a>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         EDUCATION
+    ═══════════════════════════════════════════ -->
+    <section class="education-section section-shell" id="education" aria-label="Education">
+      <div class="section-label-col reveal">
+        <p class="section-kicker">Academic Background</p>
+        <h2 class="section-heading">Edu&shy;cation.</h2>
+      </div>
+
+      <div class="education-card reveal" role="article">
+        <div class="edu-icon" aria-hidden="true">
+          <i data-lucide="graduation-cap"></i>
+        </div>
+        <div class="edu-content">
+          <span class="edu-badge">2024 — 2027</span>
+          <h3>Bachelor of Computer Applications</h3>
+          <p class="edu-college">KLE Society's SSMS BCA College, Athani</p>
+          <p class="edu-desc">Studying core computer science subjects including programming, databases, software engineering, networking, and mathematics. Actively applying academic knowledge through personal projects and internship work.</p>
+          <div class="edu-meta">
+            <div class="edu-stat">
+              <span class="edu-stat-label">CGPA</span>
+              <span class="edu-stat-value">6.63</span>
+            </div>
+            <div class="edu-stat">
+              <span class="edu-stat-label">Duration</span>
+              <span class="edu-stat-value">3 Years</span>
+            </div>
+            <div class="edu-stat">
+              <span class="edu-stat-label">Graduating</span>
+              <span class="edu-stat-value">2027</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ═══════════════════════════════════════════
+         CERTIFICATIONS
+    ═══════════════════════════════════════════ -->
+    <section class="certs-section section-shell" id="certifications" aria-label="Certifications">
+      <div class="section-heading-row reveal">
+        <div>
+          <p class="section-kicker">Learning &amp; Growth</p>
+          <h2 class="section-heading">Certifi&shy;cations.</h2>
+        </div>
+        <p class="section-sub">Courses and certifications completed to expand technical knowledge.</p>
+      </div>
+
+      <div class="cert-grid">
+
+        <article class="cert-card reveal"
+          data-img="assets/certificates/certificate-1.jpg"
+          data-name="Certificate 1"
+          data-issuer="Issuing Organisation"
+          role="button"
+          tabindex="0"
+          aria-label="View Certificate 1">
+          <div class="cert-icon" aria-hidden="true">
+            <i data-lucide="award"></i>
+          </div>
+          <span class="cert-number">01</span>
+          <h3 class="cert-name">Your Certificate Name</h3>
+          <p class="cert-issuer">Issuing Organisation</p>
+          <span class="cert-view">
+            <i data-lucide="external-link"></i>
+            View Certificate
+          </span>
+        </article>
+
+        <article class="cert-card reveal"
+          data-img="assets/certificates/certificate-2.jpg"
+          data-name="Certificate 2"
+          data-issuer="Issuing Organisation"
+          role="button"
+          tabindex="0"
+          aria-label="View Certificate 2">
+          <div class="cert-icon" aria-hidden="true">
+            <i data-lucide="award"></i>
+          </div>
+          <span class="cert-number">02</span>
+          <h3 class="cert-name">Your Certificate Name</h3>
+          <p class="cert-issuer">Issuing Organisation</p>
+          <span class="cert-view">
+            <i data-lucide="external-link"></i>
+            View Certificate
+          </span>
+        </article>
+
+        <article class="cert-card reveal"
+          data-img="assets/certificates/certificate-3.jpg"
+          data-name="Certificate 3"
+          data-issuer="Issuing Organisation"
+          role="button"
+          tabindex="0"
+          aria-label="View Certificate 3">
+          <div class="cert-icon" aria-hidden="true">
+            <i data-lucide="award"></i>
+          </div>
+          <span class="cert-number">03</span>
+          <h3 class="cert-name">Your Certificate Name</h3>
+          <p class="cert-issuer">Issuing Organisation</p>
+          <span class="cert-view">
+            <i data-lucide="external-link"></i>
+            View Certificate
+          </span>
+        </article>
+
+      </div>
+
+      <p class="cert-hint reveal">
+        <i data-lucide="info" aria-hidden="true"></i>
+        To add your certificates: drop images in <code>assets/certificates/</code> and update the certificate names in <code>index.html</code>.
+      </p>
+    </section>
+
+    <!-- Certificate Lightbox -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Certificate preview" hidden>
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close certificate preview">
+        <i data-lucide="x"></i>
+      </button>
+      <div class="lightbox-content">
+        <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+        <div class="lightbox-meta">
+          <p class="lightbox-name" id="lightbox-name"></p>
+          <p class="lightbox-issuer" id="lightbox-issuer"></p>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- ═══════════════════════════════════════════
+         LET'S CONNECT
+    ═══════════════════════════════════════════ -->
+    <section class="contact-section section-shell" id="contact" aria-label="Contact">
+      <div class="contact-left reveal">
+        <p class="section-kicker">Get in Touch</p>
+        <h2 class="section-heading">Let's<br /><em>Connect.</em></h2>
+        <p class="contact-intro">
+          Whether you're a recruiter, a fellow developer, or just someone who wants to talk about tech — I'd love to hear from you. I am actively looking for entry-level opportunities and am open to collaborations.
+        </p>
+
+        <div class="contact-details" aria-label="Contact details">
+          <a href="mailto:sakshiambali68@gmail.com" class="contact-detail-item">
+            <span class="contact-icon" aria-hidden="true"><i data-lucide="mail"></i></span>
+            <span>
+              <strong>Email</strong>
+              sakshiambali68@gmail.com
+            </span>
+          </a>
+          <a href="https://github.com/sakshiambali" target="_blank" rel="noopener noreferrer" class="contact-detail-item">
+            <span class="contact-icon" aria-hidden="true"><i data-lucide="github"></i></span>
+            <span>
+              <strong>GitHub</strong>
+              github.com/sakshiambali
+            </span>
+          </a>
+          <a href="https://www.linkedin.com/in/sakshi-ambali/" target="_blank" rel="noopener noreferrer" class="contact-detail-item">
+            <span class="contact-icon" aria-hidden="true"><i data-lucide="linkedin"></i></span>
+            <span>
+              <strong>LinkedIn</strong>
+              in/sakshi-ambali
+            </span>
+          </a>
+          <div class="contact-detail-item contact-detail-static">
+            <span class="contact-icon" aria-hidden="true"><i data-lucide="map-pin"></i></span>
+            <span>
+              <strong>Location</strong>
+              Bengaluru, India
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-right reveal">
+        <!--
+          FORMSPREE SETUP:
+          1. Go to https://formspree.io and create a free account
+          2. Create a new form → copy the action URL (e.g. https://formspree.io/f/XXXXXXXX)
+          3. Replace YOUR_FORMSPREE_ID below with your actual form ID
+          Example: action="https://formspree.io/f/abcdefgh"
+        -->
+        <form
+          id="contact-form"
+          action="https://formspree.io/f/YOUR_FORMSPREE_ID"
+          method="POST"
+          class="contact-form"
+          novalidate
+          aria-label="Contact form"
+        >
+          <div class="form-row">
+            <label>
+              Name
+              <input type="text" name="name" placeholder="Your name" required autocomplete="name" />
+            </label>
+            <label>
+              Email
+              <input type="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+            </label>
+          </div>
+
+          <label>
+            Subject
+            <input type="text" name="subject" placeholder="What's this about?" required />
+          </label>
+
+          <label>
+            Message
+            <textarea name="message" rows="5" placeholder="Tell me what's on your mind..." required></textarea>
+          </label>
+
+          <!-- Formspree honeypot spam protection -->
+          <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off" />
+
+          <button type="submit" class="button button-primary form-submit">
+            <i data-lucide="send"></i>
+            Send Message
+          </button>
+
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ═══════════════════════════════════════════
+       FOOTER
+  ═══════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-inner section-shell">
+      <div class="footer-brand">
+        <a href="#home" class="brand" aria-label="Back to top">SA</a>
+        <p>Sakshi Ambali</p>
+      </div>
+
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-social">
+        <a href="https://github.com/sakshiambali" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+          <i data-lucide="github"></i>
+        </a>
+        <a href="https://www.linkedin.com/in/sakshi-ambali/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+          <i data-lucide="linkedin"></i>
+        </a>
+        <a href="mailto:sakshiambali68@gmail.com" aria-label="Email">
+          <i data-lucide="mail"></i>
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom section-shell">
+      <p>© 2027 Sakshi Ambali. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
